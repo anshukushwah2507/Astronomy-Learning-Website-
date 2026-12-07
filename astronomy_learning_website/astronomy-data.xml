@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<astronomy>
+  <solarSystem name="Solar System">
+    <star><name>Sun</name><type>Star</type></star>
+    <planets>
+      <planet><name>Mercury</name><order>1</order><description>Closest planet to the Sun.</description></planet>
+      <planet><name>Venus</name><order>2</order><description>Second planet from the Sun.</description></planet>
+      <planet><name>Earth</name><order>3</order><description>Our home planet.</description></planet>
+      <planet><name>Mars</name><order>4</order><description>Often called the Red Planet.</description></planet>
+      <planet><name>Jupiter</name><order>5</order><description>The largest planet.</description></planet>
+      <planet><name>Saturn</name><order>6</order><description>Known for its rings.</description></planet>
+      <planet><name>Uranus</name><order>7</order><description>An ice giant.</description></planet>
+      <planet><name>Neptune</name><order>8</order><description>Farthest planet from the Sun.</description></planet>
+    </planets>
+  </solarSystem>
+</astronomy>
